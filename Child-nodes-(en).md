@@ -1,1 +1,0 @@
-Any parameter that starts with `@` in the route configuration. The child node will often be turned into a **route method** and its name will be the name of the method in the controller class by default.
