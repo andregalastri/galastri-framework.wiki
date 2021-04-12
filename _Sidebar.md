@@ -1,9 +1,9 @@
-[**Galastri Framework**](https://github.com/andregalastri/galastri-framework/wiki/Galastri-Framework)
+[**Galastri Framework**](/andregalastri/galastri-framework/wiki)
 
 **Route configuration**
 * Route controller
-* [Route parameters](https://github.com/andregalastri/galastri-framework/wiki/Route-parameters)
-  * [`output`](https://github.com/andregalastri/galastri-framework/wiki/Route-parameter-:-output)
-  * [`requestMethod`](https://github.com/andregalastri/galastri-framework/wiki/Route-parameter-:-requestMethod)
+* [Route parameters](/andregalastri/galastri-framework/wiki/Route-parameters)
+  * [`output`](/andregalastri/galastri-framework/wiki/Route-parameter-:-output)
+  * [`requestMethod`](/andregalastri/galastri-framework/wiki/Route-parameter-:-requestMethod)
 
 
