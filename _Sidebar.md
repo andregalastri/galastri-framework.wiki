@@ -6,7 +6,14 @@
     <tr><td width="9999" align="center">:us: <b><code>ENG</code></b></td></tr>
     <tr>
         <td>
-            <h2>Project configuration</h2>
+            <h2><a href="#">Getting started</a></h2>
+            <ol>
+                <li><a href="#">Installation</a></li>
+                <li><a href="#">Directory structure</a></li>
+                <li><a href="#">URL routing</a></li>
+                <li><a href="#">Framework workflow</a></li>
+            </ol>
+            <h2><a href="#">Project configuration</a></h2>
             <h2><a href="#">Route configuration</a></h2>
             <ul>
                 <li><a href="#">Parent nodes</a></li>
@@ -21,8 +28,8 @@
                     </ul>
                 </li>
             </ul>
-            <h2>Debug configuration</h2>
-            <h2>URL Tags configuration</h2>
+            <h2><a href="#">Debug configuration</a></h2>
+            <h2><a href="#">URL Tags configuration</a></h2>
         </td>
     </tr>
 </table>
@@ -31,6 +38,13 @@
     <tr><td width="9999" align="center">:brazil: <b><code>PT-BR</code></b></td></tr>
     <tr>
         <td>
+            <h2><a href="#">Iniciando</a></h2>
+            <ol>
+                <li><a href="#">Instalação</a></li>
+                <li><a href="#">Estrutura de diretórios</a></li>
+                <li><a href="#">Roteamento de URL</a></li>
+                <li><a href="#">Fluxo de trabalho do framework</a></li>
+            </ol>
             <h2><a href="#">Configuração de projeto</a></h2>
             <h2><a href="#">Configuração de rota</a></h2>
             <ul>
