@@ -31,7 +31,7 @@ Route parameters are:
 - `forceRedirect` : `null|string`
 - `namespace` : `null|string`
 - `notFoundRedirect` : `null|string`
-- `solver` : `string`
+- `output` : `string`
 - `browserCache` : `null|int`
 - `viewTemplateFile` : `null|string`
 - `viewBaseFolder` : `null|string`
