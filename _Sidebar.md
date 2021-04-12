@@ -47,8 +47,8 @@
                 <li><a href="#">Fluxo de trabalho do framework</a></li>
             </ol>
             <h2><a href="#">Configuração</a></h2>
-            <h3><a href="#">Projeto</a></h3>
-            <h3><a href="#">Rotas</a></h3>
+            <a href="#"><b>Projeto</b><br></a>
+            <a href="#"><b>Rotas</b><br></a>
             <ul>
                 <li><a href="#">Nós pais</a></li>
                 <li><a href="#">Parametros de nós pais</a></li>
