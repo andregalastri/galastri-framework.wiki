@@ -9,15 +9,15 @@
             <h3>Project configuration</h3>
             <h3><a href="#">Route configuration</a></h3>
             <ul>
-                <li><a href="#">Parent nodes</a></li>
-                <li><a href="#">Parent node parameters</a></li>
-                <li><a href="#">Child nodes</a></li>
-                <li><a href="#">Child node parameters</a></li>
-                <li><a href="#">Route controllers</a></li>
-                <li><a href="#">Route parameters</a>
+                <li><a href="#"><b>Parent nodes</b></a></li>
+                <li><a href="#"><b>Parent node parameters</b></a></li>
+                <li><a href="#"><b>Child nodes</b></a></li>
+                <li><a href="#"><b>Child node parameters</b></a></li>
+                <li><a href="#"><b>Route controllers</b></a></li>
+                <li><a href="#"><b>Route parameters</a>
                     <ul>
-                        <li><a href="#"><code>output</code></a></li>
-                        <li><a href="#"><code>requestMethod</code></a></li>
+                        <li><a href="#"><b><code>output</code></b></a></li>
+                        <li><a href="#"><b><code>requestMethod</code></b></a></li>
                     </ul>
                 </li>
             </ul>
@@ -34,15 +34,15 @@
             <h3><a href="#">Configuração de projeto</a></h3>
             <h3><a href="#">Configuração de rota</a></h3>
             <ul>
-                <li><a href="#">Nós pais</a></li>
-                <li><a href="#">Parametros de nós pais</a></li>
-                <li><a href="#">Nós filhos</a></li>
-                <li><a href="#">Parametros de nós filhos</a></li>
-                <li><a href="#">Controller de rota</a></li>
-                <li><a href="#">Parâmetros de rota</a>
+                <li><a href="#"><b>Nós pais</b></a></li>
+                <li><a href="#"><b>Parametros de nós pais</b></a></li>
+                <li><a href="#"><b>Nós filhos</b></a></li>
+                <li><a href="#"><b>Parametros de nós filhos</b></a></li>
+                <li><a href="#"><b>Controller de rota</b></a></li>
+                <li><a href="#"><b>Parâmetros de rota</a>
                     <ul>
-                        <li><a href="#"><code>output</code></a></li>
-                        <li><a href="#"><code>requestMethod</code></a></li>
+                        <li><a href="#"><b><code>output</code></b></a></li>
+                        <li><a href="#"><b><code>requestMethod</code></b></a></li>
                     </ul>
                 </li>
             </ul>
