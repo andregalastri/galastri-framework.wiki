@@ -1,4 +1,4 @@
-## [**Galastri Framework**](/andregalastri/galastri-framework/wiki)
+**[**Galastri Framework**](/andregalastri/galastri-framework/wiki)**
 
 ## Route configuration
 * **Route controller**
