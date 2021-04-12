@@ -1,7 +1,3 @@
-**[**Galastri Framework**](/andregalastri/galastri-framework/wiki)**
-
-***
-
 <table>
     <tr><td width="9999" align="center">:us: <b><code>ENG</code></b></td></tr>
     <tr>
