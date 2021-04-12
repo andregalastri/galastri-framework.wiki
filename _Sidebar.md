@@ -1,32 +1,32 @@
 **[**Galastri Framework**](/andregalastri/galastri-framework/wiki)**
-<br>:us: 
-## Project configuration
-## [Route configuration](/andregalastri/galastri-framework/wiki/Route-configuration-(en))
-* [**Parent nodes**](/andregalastri/galastri-framework/wiki/Parent-nodes-(en))
-* [**Parent node parameters**](andregalastri/galastri-framework/wiki/Parent-node-parameters-(en))
-* [**Child nodes**](/andregalastri/galastri-framework/wiki/Child-nodes-(en))
-* [**Child node parameters**](/andregalastri/galastri-framework/wiki/Child-node-parameters-(en))
-* [**Route controllers**](/andregalastri/galastri-framework/wiki/Route-controller-(en))
-* [**Route parameters**](/andregalastri/galastri-framework/wiki/Route-parameters-(en))
-  * [`output`](/andregalastri/galastri-framework/wiki/Route-parameter-:-output-(en))
-  * [`requestMethod`](/andregalastri/galastri-framework/wiki/Route-parameter-:-requestMethod-(en))
-## Debug configuration
-## [URL tags configuration](/andregalastri/galastri-framework/wiki/URL-tags-configuration-(en))
 
+***
+:us: **`ENG`**
+## Project configuration
+## [Route configuration]()
+* [**Parent nodes**]()
+* [**Parent node parameters**]()
+* [**Child nodes**]()
+* [**Child node parameters**]()
+* [**Route controllers**]()
+* [**Route parameters**]()
+  * [`output`]()
+  * [`requestMethod`]()
+## Debug configuration
+## [URL tags configuration]()
 
 ***
 
-
-<br>:brazil:
+:brazil:  **`PT-BR`**
 ## Configuração de projeto
-## [Configuração de rota](/andregalastri/galastri-framework/wiki/Route-configuration-(en))
-* [**Nó pai**](/andregalastri/galastri-framework/wiki/Parent-nodes-(en))
-* [**Parâmetros de nó pai**](andregalastri/galastri-framework/wiki/Parent-node-parameters-(en))
-* [**Nó filho**](/andregalastri/galastri-framework/wiki/Child-nodes-(en))
-* [**Parâmetros de nó filho**](/andregalastri/galastri-framework/wiki/Child-node-parameters-(en))
-* [**Controllers de rota**](/andregalastri/galastri-framework/wiki/Route-controller-(en))
-* [**Parâmetros de rota**](/andregalastri/galastri-framework/wiki/Route-parameters-(en))
-  * [`output`](/andregalastri/galastri-framework/wiki/Route-parameter-:-output-(en))
-  * [`requestMethod`](/andregalastri/galastri-framework/wiki/Route-parameter-:-requestMethod-(en))
+## [Configuração de rota]()
+* [**Nó pai**]()
+* [**Parâmetros de nó pai**]()
+* [**Nó filho**]()
+* [**Parâmetros de nó filho**]()
+* [**Controllers de rota**]()
+* [**Parâmetros de rota**]()
+  * [`output`]()
+  * [`requestMethod`]()
 ## Configuração de Debug
-## [Tags de URL](/andregalastri/galastri-framework/wiki/URL-tags-configuration-(en))
+## [Tags de URL]()
