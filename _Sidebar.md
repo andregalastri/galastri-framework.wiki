@@ -6,8 +6,8 @@
     <tr><td width="9999" align="center">:us: <b><code>ENG</code></b></td></tr>
     <tr>
         <td>
-            <h2>Project configuration</h2>
-            <h2><a href="#">Route configuration</a></h2>
+            <h3>Project configuration</h3>
+            <h3><a href="#">Route configuration</a></h3>
             <ul>
                 <li><a href="#">Parent nodes</a></li>
                 <li><a href="#">Parent node parameters</a></li>
@@ -21,8 +21,8 @@
                     </ul>
                 </li>
             </ul>
-            <h2>Debug configuration</h2>
-            <h2>URL Tags configuration</h2>
+            <h3>Debug configuration</h3>
+            <h3>URL Tags configuration</h3>
         </td>
     </tr>
 </table>
@@ -31,8 +31,8 @@
     <tr><td width="9999" align="center">:brazil: <b><code>PT-BR</code></b></td></tr>
     <tr>
         <td>
-            <h2><a href="#">Configuração de projeto</a></h2>
-            <h2><a href="#">Configuração de rota</a></h2>
+            <h3><a href="#">Configuração de projeto</a></h3>
+            <h3><a href="#">Configuração de rota</a></h3>
             <ul>
                 <li><a href="#">Nós pais</a></li>
                 <li><a href="#">Parametros de nós pais</a></li>
@@ -46,8 +46,8 @@
                     </ul>
                 </li>
             </ul>
-            <h2><a href="#">Configuração de debug</a></h2>
-            <h2><a href="#">Configuração de URL Tags</a></h2>
+            <h3><a href="#">Configuração de debug</a></h3>
+            <h3><a href="#">Configuração de URL Tags</a></h3>
         </td>
     </tr>
 </table>
