@@ -35,7 +35,7 @@
     <tr><td width="9999" align="center">:brazil: <b><code>PT-BR</code></b></td></tr>
     <tr>
         <td>
-            <h2>>Início</h2>
+            <h2>Início</h2>
             <ol>
                 <li><a href="#">Instalação</a></li>
                 <li><a href="#">Estrutura de diretórios</a></li>
