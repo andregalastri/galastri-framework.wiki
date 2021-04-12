@@ -1,7 +1,8 @@
 **[**Galastri Framework**](/andregalastri/galastri-framework/wiki)**
 
 ***
-:us: **`ENG`**
+<table><tr><td width="9999" align="center">:us: <b><code>ENG</code></b></td></tr></table>
+
 ## Project configuration
 ## [Route configuration]()
 * [**Parent nodes**]()
@@ -16,8 +17,8 @@
 ## [URL tags configuration]()
 
 ***
+<table><tr><td width="9999" align="center">:brazil: <b><code>PT-BR</code></b></td></tr></table>
 
-:brazil:  **`PT-BR`**
 ## Configuração de projeto
 ## [Configuração de rota]()
 * [**Nó pai**]()
