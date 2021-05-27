@@ -1,6 +1,4 @@
-# Instalação rápida
-
-## Download
+# Download
 No momento há duas formas de instalação: Através do **link** do Github ou através do comando `git clone`.
 
 **Pelo link:**<br>
@@ -12,6 +10,3 @@ No momento há duas formas de instalação: Através do **link** do Github ou at
 1. Navegue até o diretório onde deseja que o framework seja baixado;
 1. Digite e execute o comando abaixo:<br>
 **`git clone https://github.com/andregalastri/galastri-framework.git`**
-
-## Configuração
-...
