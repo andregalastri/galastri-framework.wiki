@@ -1,33 +1,7 @@
 <table>
     <tr><td width="9999" align="center">:us: <b><code>ENG</code></b></td></tr>
     <tr>
-        <td>
-            <h2>Getting started</h2>
-            <ol>
-                <li><a href="#">Installation</a></li>
-                <li><a href="#">Directory structure</a></li>
-                <li><a href="#">URL routing</a></li>
-                <li><a href="#">Framework workflow</a></li>
-            </ol>
-            <h2>Configuring</h2>
-            <h4><a href="#">Project</a></h4>
-            <h4><a href="#">Route</a></h4>
-            <ul>
-                <li><a href="#">Parent nodes</a></li>
-                <li><a href="#">Parent node parameters</a></li>
-                <li><a href="#">Child nodes</a></li>
-                <li><a href="#">Child node parameters</a></li>
-                <li><a href="#">Route controllers</a></li>
-                <li><a href="#">Route parameters</a>
-                    <ul>
-                        <li><a href="#"><code>output</code></a></li>
-                        <li><a href="#"><code>requestMethod</code></a></li>
-                    </ul>
-                </li>
-            </ul>
-            <h4><a href="#">Debug</a></h4>
-            <h4><a href="#">URL Tags</a></h4>
-        </td>
+        <td align="center">Coming soon</td>
     </tr>
 </table>
 
