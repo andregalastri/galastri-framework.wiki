@@ -7,7 +7,7 @@
 - [PHP](https://www.php.net/) (7.4 ou superior)
 
 Você pode fazer a instalação destes softwares separadamente e configurá-los da maneira que desejar.<br>
-Também é possível utilizar um pacote de software de servidores, como o [XAMPP](https://www.apachefriends.org/pt_br/index.html) ou similares, desde que contenha os software com as versões listadas acima.
+Também é possível utilizar um pacote de software de servidores, como o [XAMPP](https://www.apachefriends.org/pt_br/index.html) ou similares.
 
 <br>
 
