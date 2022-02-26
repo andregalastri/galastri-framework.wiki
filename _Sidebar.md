@@ -11,7 +11,7 @@
         <td>
             <h2>Início</h2>
             <ol>
-                <li><a href="#">Instalação</a></li>
+                <li><a href="Instala%C3%A7%C3%A3o-(br)">Instalação</a></li>
                 <li><a href="#">Estrutura de diretórios</a></li>
                 <li><a href="#">Roteamento de URL</a></li>
                 <li><a href="#">Fluxo de trabalho do framework</a></li>
