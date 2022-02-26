@@ -32,37 +32,6 @@ Escolha uma das formas de baixar o **Galastri Framework**:
 **`git clone https://github.com/andregalastri/galastri-framework.git`**
 
 Qualquer uma das duas formas vão baixar exatamente o mesmo pacote de arquivos necessários para o funcionamento do framework.
-<br><br>
-
-### Estrutura básica do framework
-Após baixar e extrair os arquivos, posicione-os em um diretório de sua preferência. A estrutura dos arquivos baixados é parecida com esta. Apenas os diretórios e arquivos mais:
-```
-.
-├── app                    # Diretório do projeto
-│   ├── config             # Contém as configurações do projeto
-│   ├── controllers        # Contém os controllers (padrão MVC) do projeto
-│   ├── views              # Contém as views (padrão MVC) das páginas do projeto
-│   └── ...
-├── galastri               # Diretório do framework
-│   ├── core               # Contém o núcleo do framework
-│   ├── extensions         # Contém extensões do núcleo do framework
-│   ├── lang               # Contém pacotes de idioma do framework
-│   ├── misc               # Contém arquivos sem categoria do framework
-│   ├── modules            # Contém módulos do framework
-│   ├── bootstrap.php      # Arquivo de inicialização do framework
-│   ├── const.php          # Constantes usadas pelo framework
-│   └── vardump.php        # Função global que apresenta um var_dump mais estruturado
-│
-├── logs                   # Contém logs gerados pelo framework
-│
-├── public_html            # Diretório público
-│   ├── .htaccess          # Arquivo de reescrita do servidor
-│   └── index.php          # Arquivo index que executa o bootstrap para inicialização
-│
-├── vendor                 # Diretório para arquivos de terceiros e autoloader
-│   └── ...
-└── ...
-```
 
 <br>
 
