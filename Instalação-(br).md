@@ -129,3 +129,11 @@ Agora edite o arquivo **index.php** e modifique o valor de `$projectDirectory = 
 <b>IMPORTANTE</b><br>
 Perceba que seus arquivos de projeto não precisam ficar dentro do diretório público para o funcionamento do framework, pois isso significaria uma grave ameaça à segurança de seu projeto. Por questões de segurança, sempre mantenha os arquivos de projeto fora do 
 </td></tr></table>
+
+<br>
+
+### 3. Teste
+
+Acesse o endereço de seu ambiente (geralmente http://localhost). Você deverá ver uma tela como a mostrada abaixo:
+
+![image](https://user-images.githubusercontent.com/49572917/155855105-492ffc8a-9005-4016-8c98-0c75c2fe83a6.png)
