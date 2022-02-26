@@ -1,5 +1,4 @@
-
-# Estrutura de diretórios
+# ESTRUTURA DE DIRETÓRIOS
 A estrutura básica do projeto é dividida em quatro diretórios base
 
 * O diretório `app` é onde o desenvolvedor irá criar seu projeto e configurá-lo.
