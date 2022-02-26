@@ -129,7 +129,7 @@ Perceba que seus arquivos de projeto não precisam ficar dentro do diretório p�
 
 <br>
 
-### 3. Teste
+### 3. Faça um teste
 
 Acesse o endereço de seu ambiente (geralmente http://localhost). Você deverá ver uma tela como a mostrada abaixo:
 
