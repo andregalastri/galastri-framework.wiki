@@ -1,8 +1,5 @@
 # INSTALAÇÃO
 
-Instalação do Galastri Framework.
-
-
 ## REQUISITOS
 
 É necessário que seu ambiente tenha os seguintes softwares instalados e configurados:
