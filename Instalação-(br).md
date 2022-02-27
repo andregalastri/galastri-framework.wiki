@@ -80,7 +80,7 @@ Agora edite o arquivo **index.php** e modifique o valor de `$projectDirectory = 
 * **Exemplos**
    ```php
    // Em ambientes Windows:
-   $projectDirectory = 'C:\Users\Documents\Projetos\meu_projeto';
+   $projectDirectory = 'C:/Users/Documents/Projetos/meu_projeto';
 
    // Ou em ambientes Linux/Unix:
    $projectDirectory = '/home/Meus Projetos/meu_projeto';
