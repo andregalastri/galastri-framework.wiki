@@ -70,8 +70,7 @@ Em seu ambiente você provavelmente possui um **diretório público** chamado **
    └── ...
    ```
    > **NOTA**: Ao fazer desta forma, você deverá fazer uma configuração adicional no arquivo de configuração de projeto localizado em `app/config/project.php`, informando no parâmetro `urlRoot` o caminho até à subpasta onde os arquivos estão.
-
-<br>
+<br><br>
 
 ### 2. Defina o caminho para seu projeto
 
@@ -94,8 +93,7 @@ Agora edite o arquivo **index.php** e modifique o valor de `$projectDirectory = 
 <b>IMPORTANTE</b><br>
 Perceba que seus arquivos de projeto não precisam ficar dentro do diretório público para o funcionamento do framework, pois isso significaria uma grave ameaça à segurança de seu projeto. Por questões de segurança, **sempre** mantenha os arquivos de projeto fora do diretório público.
 </td></tr></table>
-
-<br>
+<br><br>
 
 ### 3. Faça um teste
 
