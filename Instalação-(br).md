@@ -77,13 +77,12 @@ Em seu ambiente você provavelmente possui um **diretório público** chamado **
 
 Agora edite o arquivo **index.php** e modifique o valor de `$projectDirectory = '..'` para o caminho do diretório onde o framework está.
 
-* **Windows**
+* **Exemplos**
    ```php
+   // Em ambientes Windows:
    $projectDirectory = 'C:\Users\Documents\Projetos\meu_projeto';
-   ```
 
-* **Linux/Unix**
-   ```php
+   // Ou em ambientes Linux/Unix:
    $projectDirectory = '/home/Meus Projetos/meu_projeto';
    ```
     
@@ -93,13 +92,13 @@ Agora edite o arquivo **index.php** e modifique o valor de `$projectDirectory = 
 
 <table><tr><td>
 <b>IMPORTANTE</b><br>
-Perceba que seus arquivos de projeto não precisam ficar dentro do diretório público para o funcionamento do framework, pois isso significaria uma grave ameaça à segurança de seu projeto. Por questões de segurança, sempre mantenha os arquivos de projeto fora do 
+Perceba que seus arquivos de projeto não precisam ficar dentro do diretório público para o funcionamento do framework, pois isso significaria uma grave ameaça à segurança de seu projeto. Por questões de segurança, **sempre** mantenha os arquivos de projeto fora do diretório público.
 </td></tr></table>
 
 <br>
 
 ### 3. Faça um teste
 
-Acesse o endereço de seu ambiente (geralmente http://localhost). Você deverá ver uma tela como a mostrada abaixo:
+Acesse o endereço de seu ambiente (geralmente http://localhost). Você verá uma tela como a mostrada abaixo:
 
 ![image](https://user-images.githubusercontent.com/49572917/155855105-492ffc8a-9005-4016-8c98-0c75c2fe83a6.png)
