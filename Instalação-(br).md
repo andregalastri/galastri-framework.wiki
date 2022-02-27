@@ -18,7 +18,10 @@ Não se esqueça de habilitar o módulo de reescrita <code>mod_rewrite</code> do
 
 <br>
 
-> **NOTA**: É possível utilizar também outros servidores sem suporte ao **.htaccess**, como o Nginx. Neste caso, você terá de configurar o servidor para que ele redirecione todas as requisições para o arquivo **index.php**. Também é necessário que o
+> **NOTA**: É possível utilizar também outros servidores sem suporte ao **.htaccess**, como o [Nginx](http://nginx.org/). Neste caso, você terá de fazer as seguintes configurações manualmente:
+> 1. Redirecionar todas as requisições para o arquivo **index.php**;
+> 1. Remover automaticamente as barras `/` do final da URL;
+> 1. (Opcional) Remover automaticamente o www da URL.
 
 <br>
 
