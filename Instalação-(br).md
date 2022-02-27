@@ -3,7 +3,7 @@
 ## REQUISITOS
 
 É necessário que seu ambiente tenha os seguintes softwares instalados e configurados:
-- Servidor HTTP [Apache](https://httpd.apache.org/) (2.4 ou superior) ou equivalente com suporte a configurações **.htaccess**
+- Servidor [Apache](https://httpd.apache.org/) (2.4 ou superior) ou equivalente com suporte a configurações **.htaccess**.
 - [PHP](https://www.php.net/) (7.4 ou superior)
 
 Você pode fazer a instalação destes softwares separadamente e configurá-los da maneira que desejar.<br>
@@ -11,10 +11,14 @@ Também é possível utilizar um pacote de software de servidores, como o [XAMPP
 
 <br>
 
-<table><tr><td>
+<table><tr><td width="9999">
 <b>IMPORTANTE</b><br>
-Este framework utiliza arquivo <b>.htaccess</b> para redirecionar as requisições para o arquivo <b>index.php</b>. Por causa disso necessário que o módulo de reescrita <code>mod_rewrite</code> do Apache (ou do servidor HTTP que estiver usando) esteja instalado e ativado.
+Não se esqueça de habilitar o módulo de reescrita <code>mod_rewrite</code> do Apache (ou do servidor HTTP que estiver usando).
 </td></tr></table>
+
+<br>
+
+> **NOTA**: É possível utilizar também outros servidores sem suporte ao **.htaccess**, como o Nginx. Neste caso, você terá de configurar o servidor para que ele redirecione todas as requisições para o arquivo **index.php**. Também é necessário que o
 
 <br>
 
@@ -90,7 +94,7 @@ Agora edite o arquivo **index.php** e modifique o valor de `$projectDirectory = 
 
 <br>
 
-<table><tr><td>
+<table><tr><td width="9999">
 <b>IMPORTANTE</b><br>
 Perceba que seus arquivos de projeto não precisam ficar dentro do diretório público para o funcionamento do framework, pois isso significaria uma grave ameaça à segurança de seu projeto. Por questões de segurança, **sempre** mantenha os arquivos de projeto fora do diretório público.
 </td></tr></table>
