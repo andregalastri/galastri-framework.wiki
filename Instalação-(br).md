@@ -98,6 +98,6 @@ Perceba que seus arquivos de projeto não precisam ficar dentro do diretório p�
 
 ### 3. Faça um teste
 
-Acesse o endereço de seu ambiente (geralmente http://localhost). Você verá uma tela como a mostrada abaixo:
+Acesse o endereço de seu ambiente e você verá uma tela como a mostrada abaixo:
 
 ![image](https://user-images.githubusercontent.com/49572917/155855105-492ffc8a-9005-4016-8c98-0c75c2fe83a6.png)
