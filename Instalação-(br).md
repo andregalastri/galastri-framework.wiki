@@ -1,6 +1,5 @@
 # COMEÇANDO
 O **Galastri Framework** é bem simples e direto na hora da instalação. Existem diversas formas para executá-lo. Aqui, daremos alguns exêmplos básicos de como iniciar um ambiente para você começar a utilizá-lo!
-
 <br>
 
 ## DOWNLOAD
@@ -33,12 +32,13 @@ Existem várias formas de executar tal arquivo. Veja abaixo alguns exemplos de c
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </td>
 <td width="9999"><span><b>UTILIZANDO O SERVIDOR EMBUTIDO DO PHP</b></span><br>
-Com certeza a forma mais fácil para conhecer o framework!
+<sup>Com certeza a forma mais fácil para conhecer o framework!</sup>
 <br><br>
 
 Escolha abaixo seu sistema operacional
 <details>
-<summary><b>Windows</b></summary>
+<summary><b>
+<img src="https://user-images.githubusercontent.com/49572917/156066901-c3e3b987-2c40-44d4-8c2d-fa8be93ac2a7.png"> Windows</b></summary>
 <br>
 
 * Baixe o [PHP para Windows](https://windows.php.net/download) na versão 7.4 ou superior. Prefira a versão **Non Thread Safe** empacotada em arquivo ZIP;
@@ -55,18 +55,32 @@ Escolha abaixo seu sistema operacional
       extension=pdo_sqlite
       ```
     * Salve o arquivo e feche.<br><br>
-* Abra a linha de comando e execute o seguinte comando. Lembre-se de preencher o caminho para o `public_html\index.php` onde você extraiu os arquivos do framework.
+* Abra a Linha de Comando (CMD) e execute o seguinte comando. Lembre-se de preencher o caminho para o `public_html\index.php` onde você extraiu os arquivos do framework.
    ```cmd
    cd C:\php
    php.exe -S localhost:8000 C:\CAMIMHO\ATÉ\O\public_html\index.php
    ```
 * Abra seu navegador e acesse o endereço http://localhost:8000
 * Você deverá ver uma tela parecida com a seguite:<br>
-   <img src="https://user-images.githubusercontent.com/49572917/156065451-500b45da-f05b-4968-922d-fe462e38d5d0.png" width="640">
+   <img src="https://user-images.githubusercontent.com/49572917/156065451-500b45da-f05b-4968-922d-fe462e38d5d0.png">
 
 </details>
+
 <details>
-<summary><b>Linux</b></summary>
+<summary><img src="https://user-images.githubusercontent.com/49572917/156069763-66157e51-a05a-45c0-bf4b-24b16b971d22.png"> <b>Ubuntu/Debian</b></summary>
+<br>
+
+* Abra o terminal e execute o comando abaixo
+   ```bash
+   sudo apt install php php-fileinfo php-mbstring php-pdo-mysql php-pdo-pgsql php-pdo-sqlite
+   ```
+* Assim que a instalação terminar execute o seguinte comando. Lembre-se de preencher o caminho para o `public_html\index.php` onde você extraiu os arquivos do framework.
+   ```bash
+   php -S localhost:8000 C:\CAMIMHO\ATÉ\O\public_html\index.php
+   ```
+* Abra seu navegador e acesse o endereço http://localhost:8000
+* Você deverá ver uma tela parecida com a seguite:<br>
+   <img src="https://user-images.githubusercontent.com/49572917/156065451-500b45da-f05b-4968-922d-fe462e38d5d0.png">
 </details>
 
 </td></tr>
