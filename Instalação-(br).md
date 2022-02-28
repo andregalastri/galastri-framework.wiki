@@ -1,27 +1,5 @@
-# INSTALAÇÃO
-
-## REQUISITOS
-
-É necessário que seu ambiente tenha os seguintes softwares instalados e configurados:
-- Servidor [Apache](https://httpd.apache.org/) (2.4 ou superior) ou equivalente com suporte a configurações **.htaccess**.
-- [PHP](https://www.php.net/) (7.4 ou superior)
-
-Você pode fazer a instalação destes softwares separadamente e configurá-los da maneira que desejar.<br>
-Também é possível utilizar um pacote de software de servidores, como o [XAMPP](https://www.apachefriends.org/pt_br/index.html) ou similares.
-
-<br>
-
-<table><tr><td width="9999">
-<b>IMPORTANTE</b><br>
-Não se esqueça de habilitar o módulo de reescrita <code>mod_rewrite</code> do Apache (ou do servidor HTTP que estiver usando).
-</td></tr></table>
-
-<br>
-
-> **NOTA**: É possível utilizar também outros servidores sem suporte ao **.htaccess**, como o [Nginx](http://nginx.org/). Neste caso, você terá de fazer as seguintes configurações manualmente:
-> 1. Redirecionar todas as requisições para o arquivo **index.php**;
-> 1. Remover automaticamente as barras `/` do final da URL;
-> 1. (Opcional) Remover automaticamente o www da URL.
+# COMEÇANDO
+O **Galastri Framework** é bem simples e direto na hora da instalação. Existem diversas formas para executá-lo. Aqui, daremos alguns exêmplos básicos de como iniciar um ambiente para você começar a utilizá-lo!
 
 <br>
 
@@ -41,6 +19,44 @@ Escolha uma das formas de baixar o **Galastri Framework**:
 Qualquer uma das duas formas vão baixar exatamente o mesmo pacote de arquivos necessários para o funcionamento do framework.
 
 <br>
+
+## MÃOS À OBRA!
+Uma vez baixado e extraído os arquivos do framework, acesse o local onde eles estão. Você verá que existe uma pasta chamada **`public_html`**. Dentro dela, há um arquivo chamado **`index.php`**. Este é o arquivo que irá inicializar o framework, portanto, é necessário que executemos este arquivo em um servidor HTTP com [PHP](https://www.php.net/) (7.4 ou superior).
+
+Existem várias formas de executar tal arquivo. Veja abaixo alguns exemplos de como fazer:
+
+<br>
+
+<table>
+<tr><td width="255" valign="top"><img src="https://user-images.githubusercontent.com/49572917/156057214-abbe4f9f-3243-4971-9d56-ce0f8e97250b.png"></td>
+<td width="9999"><span><b>UTILIZANDO O SERVIDOR EMBUTIDO DO PHP</b></span><br>
+Com certeza a forma mais fácil para conhecer o framework!
+<br><br>
+
+Escolha abaixo seu sistema operacional
+<details>
+<summary><b>Windows</b></summary>
+<br>
+
+* Baixe o [PHP para Windows](https://windows.php.net/download) na versão 7.4 ou superior. Prefira a versão **Non Thread Safe** empacotada em arquivo ZIP;
+* Extraia os arquivos em **`C:\php`**;
+* Abra a linha de comando e execute o seguinte comando. Lembre-se de preencher o caminho para o `public_html\index.php` onde você extraiu os arquivos do framework.
+   ```cmd
+   cd php
+   php.exe -S localhost:8000 C:\CAMIMHO\ATÉ\O\public_html\index.php
+   ```
+* Abra seu navegador e acesse o endereço http://localhost:8000
+* Você deverá ver uma tela parecida com a seguite:
+   ![image](https://user-images.githubusercontent.com/49572917/155855105-492ffc8a-9005-4016-8c98-0c75c2fe83a6.png)
+
+</details>
+
+<details>
+<summary><b>Linux</b></summary>
+</details>
+
+</td></tr>
+</table>
 
 ## INSTALAÇÃO
 O framework trabalha com a separação dos arquivos de acesso público e dos arquivos de projeto. Os arquivos de projeto podem ficar em qualquer parte do seu ambiente. Já os arquivos de acesso público precisam estar no diretório público, conforme a configuração do seu servidor HTTP.
