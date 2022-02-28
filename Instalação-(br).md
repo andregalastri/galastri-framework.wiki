@@ -28,7 +28,11 @@ Existem várias formas de executar tal arquivo. Veja abaixo alguns exemplos de c
 <br>
 
 <table>
-<tr><td width="255" valign="top"><img src="https://user-images.githubusercontent.com/49572917/156057214-abbe4f9f-3243-4971-9d56-ce0f8e97250b.png"></td>
+<tr><td width="255" valign="top">
+
+![](https://user-images.githubusercontent.com/49572917/156057214-abbe4f9f-3243-4971-9d56-ce0f8e97250b.png)
+
+</td>
 <td width="9999"><span><b>UTILIZANDO O SERVIDOR EMBUTIDO DO PHP</b></span><br>
 Com certeza a forma mais fácil para conhecer o framework!
 <br><br>
