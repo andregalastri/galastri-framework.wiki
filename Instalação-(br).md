@@ -28,10 +28,9 @@ Existem várias formas de executar tal arquivo. Veja abaixo alguns exemplos de c
 <br>
 
 <table>
-<tr><td width="255" valign="top">
-
-![](https://user-images.githubusercontent.com/49572917/156057214-abbe4f9f-3243-4971-9d56-ce0f8e97250b.png)
-
+<tr><td width="24" valign="top">
+<img src="https://user-images.githubusercontent.com/49572917/156057214-abbe4f9f-3243-4971-9d56-ce0f8e97250b.png" width="24" height="24">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </td>
 <td width="9999"><span><b>UTILIZANDO O SERVIDOR EMBUTIDO DO PHP</b></span><br>
 Com certeza a forma mais fácil para conhecer o framework!
@@ -40,6 +39,9 @@ Com certeza a forma mais fácil para conhecer o framework!
 Escolha abaixo seu sistema operacional
 <details>
 <summary><b>Windows</b></summary>
+
+<table>
+<tr><td width="500">
 <br>
 
 * Baixe o [PHP para Windows](https://windows.php.net/download) na versão 7.4 ou superior. Prefira a versão **Non Thread Safe** empacotada em arquivo ZIP;
@@ -50,11 +52,12 @@ Escolha abaixo seu sistema operacional
    php.exe -S localhost:8000 C:\CAMIMHO\ATÉ\O\public_html\index.php
    ```
 * Abra seu navegador e acesse o endereço http://localhost:8000
-* Você deverá ver uma tela parecida com a seguite:
-   ![image](https://user-images.githubusercontent.com/49572917/155855105-492ffc8a-9005-4016-8c98-0c75c2fe83a6.png)
+* Você deverá ver uma tela parecida com a seguite:<br>
+![image](https://user-images.githubusercontent.com/49572917/155855105-492ffc8a-9005-4016-8c98-0c75c2fe83a6.png)
+
+</td></tr></table>
 
 </details>
-
 <details>
 <summary><b>Linux</b></summary>
 </details>
