@@ -57,7 +57,7 @@ Escolha abaixo seu sistema operacional
     * Salve o arquivo e feche.<br><br>
 * Abra a linha de comando e execute o seguinte comando. Lembre-se de preencher o caminho para o `public_html\index.php` onde você extraiu os arquivos do framework.
    ```cmd
-   cd php
+   cd C:\php
    php.exe -S localhost:8000 C:\CAMIMHO\ATÉ\O\public_html\index.php
    ```
 * Abra seu navegador e acesse o endereço http://localhost:8000
