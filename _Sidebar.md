@@ -1,12 +1,12 @@
 <table>
-    <tr><td width="100%" align="center">:us: <b><code>ENG</code></b></td></tr>
+    <tr><td align="center">:us: <b><code>ENG</code></b></td></tr>
     <tr>
         <td align="center">Coming soon</td>
     </tr>
 </table>
 
 <table>
-    <tr><td width="100%" align="center">:brazil: <b><code>PT-BR</code></b></td></tr>
+    <tr><td align="center">:brazil: <b><code>PT-BR</code></b></td></tr>
     <tr>
         <td>
             <h2>Início</h2>
