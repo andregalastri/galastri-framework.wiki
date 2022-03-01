@@ -27,7 +27,7 @@ Escolha uma das formas de baixar o **Galastri Framework**:
 <img src="https://user-images.githubusercontent.com/49572917/156077234-7e07af90-510a-434a-a3a8-033045ed839b.png" width="24" height="24">
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </td>
-<td width="9999"><span><b>BAIXAR PELO GIT</b></span><br>
+<td width="9999"><span><b>CLONAR PELO GIT</b></span><br>
 <sup>Baixe o repositório via linha de comando.</sup>
 <br>
 
@@ -43,7 +43,7 @@ Escolha uma das formas de baixar o **Galastri Framework**:
 <img src="https://user-images.githubusercontent.com/49572917/156076940-dd5e60fa-e2f7-454f-8458-35225d4d0f70.png" width="24" height="24">
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </td>
-<td width="9999"><span><b>BAIXAR PELO DIRETAMENTE PELO LINK</b></span><br>
+<td width="9999"><span><b>BAIXAR DIRETAMENTE PELO LINK</b></span><br>
 <sup>Faça o download direto.</sup>
 <br>
 
