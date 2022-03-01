@@ -73,7 +73,7 @@ Escolha abaixo seu sistema operacional
 <img src="https://user-images.githubusercontent.com/49572917/156066901-c3e3b987-2c40-44d4-8c2d-fa8be93ac2a7.png"> Windows</b></summary>
 <br>
 
-* Baixe o [PHP para Windows](https://windows.php.net/download) na versão 7.4 ou superior. Prefira a versão **Non Thread Safe** empacotada em arquivo ZIP;
+* Baixe o [PHP para Windows](https://windows.php.net/download) na versão 7.4 ou superior. Escolha sempre a versão **Thread Safe**, empacotada em arquivo ZIP;
 * Extraia os arquivos em **`C:\php`**;
 * Acesse a pasta **`C:\php`**
    * Localize o arquivo **`php.ini-production`** e renomeie-o para **`php.ini`**;
@@ -122,14 +122,15 @@ Escolha abaixo seu sistema operacional
 * Abra a Linha de Comando (CMD) e execute o seguinte comando.<br>
    ```cmd
    cd C:\php
-   php.exe -S localhost:8000 C:\CAMIMHO\ATÉ\O\public_html\index.php
+   php.exe -S localhost:8000 C:\caminho_até_o\public_html\index.php
    ```
-   > **IMPORTANTE**: substitua o **`C:\CAMIMHO\ATÉ\O\public_html\index.php`** para o caminho onde está o **`public_html/index.php`**, do framework que você acabou de baixar!
+   > **IMPORTANTE**: substitua o **`C:\caminho_até_o\public_html\index.php`** para o caminho onde está o **`public_html/index.php`**, do framework que você acabou de baixar!
 <br>
 
 * Abra seu navegador e acesse o endereço http://localhost:8000
 * Você deverá ver uma tela parecida com a seguite:<br><br>
-   <img src="https://user-images.githubusercontent.com/49572917/156065451-500b45da-f05b-4968-922d-fe462e38d5d0.png">
+   <img src="https://user-images.githubusercontent.com/49572917/156065451-500b45da-f05b-4968-922d-fe462e38d5d0.png"><br><br>
+* **Pronto, você já está rodando o Galastri Framework!**
 </details>
 
 <details>
@@ -138,14 +139,15 @@ Escolha abaixo seu sistema operacional
 
 * Execute o seguinte comando:
    ```bash
-   php -S localhost:8000 /CAMIMHO/ATÉ/O/public_html/index.php
+   php -S localhost:8000 /caminho_até_o/public_html/index.php
    ```
-   > **IMPORTANTE**: substitua o **`/CAMIMHO/ATÉ/O/public_html/index.php`** para o caminho onde está o **`public_html/index.php`**, do framework que você acabou de baixar!
+   > **IMPORTANTE**: substitua o **`/caminho_até_o/public_html/index.php`** para o caminho onde está o **`public_html/index.php`**, do framework que você acabou de baixar!
 <br>
 
 * Abra seu navegador e acesse o endereço http://localhost:8000
 * Você deverá ver uma tela parecida com a seguite:<br><br>
-   <img src="https://user-images.githubusercontent.com/49572917/156065451-500b45da-f05b-4968-922d-fe462e38d5d0.png">
+   <img src="https://user-images.githubusercontent.com/49572917/156065451-500b45da-f05b-4968-922d-fe462e38d5d0.png"><br><br>
+* **Pronto, você já está rodando o Galastri Framework!**
 </details>
 
 </td></tr>
@@ -165,20 +167,59 @@ Escolha abaixo seu sistema operacional
 <img src="https://user-images.githubusercontent.com/49572917/156066901-c3e3b987-2c40-44d4-8c2d-fa8be93ac2a7.png"> Windows</b></summary>
 <br>
 
-* Baixe o [PHP para Windows](https://windows.php.net/download) na versão 7.4 ou superior. Prefira a versão **Non Thread Safe** empacotada em arquivo ZIP;
-* Extraia os arquivos em **`C:\php`**;
-* Acesse a pasta **`C:\php`**
-   * Localize o arquivo **`php.ini-production`** e renomeie-o para **`php.ini`**;
-   * Abra o **`php.ini`** no Bloco de Notas;
-   * Procure pelas seguintes extensões e remova os ponto-e-virgulas da frente dos comandos para habilitá-las:
-      ```ini
-      extension=fileinfo
-      extension=mbstring
-      extension=pdo_mysql
-      extension=pdo_pgsql
-      extension=pdo_sqlite
+* Baixe o [Apache para Windows](https://www.apachelounge.com/download/) na versão 2.4 ou superior.
+* Extraia os arquivos em uma pasta de sua preferência.
+* Vá até os arquivos extraídos e mova a pasta **`Apache24`** para **`C:\`**.<br><br>
+* Vamos criar um **Virtual Host** que aponte para o local onde está o **`public_html\index.php`** do nosso framework!
+   * Vá até **`C:\Apache24\conf`** e edite o arquivo **`httpd.conf`**
+   * Vá até o final do arquivo e cole o seguinte código:
+      ```conf
+      # Virtual Host Galastri Framework
+      Include conf/extra/galastri-framework.conf
       ```
-    * Salve o arquivo e feche.<br><br>
+   * Salve o arquivo e feche.
+   * Vá até **`C:\Apache24\conf\extras`** e crie um novo arquivo chamado **`galastri-framework.conf`**<br><br>
+      > **IMPORTANTE**: Tenha atenção à extensão. O arquivo deve ter a extensão `.conf`
+   * Abra o **`galastri-framework.conf`** e cole os comandos a seguir:
+      ```conf
+      Listen 8000
+
+      <VirtualHost *:8000>
+          LoadModule rewrite_module modules/mod_rewrite.so
+
+          # PHP Libs
+          PHPIniDir "C:/php"
+          LoadFile "C:/php/libpq.dll"
+          LoadFile "C:/php/libsqlite3.dll"
+      
+          # Caso seu PHP seja o 7.4, troque o php8apache2_4.dll por php7apache2_4.dll"
+          LoadModule php_module "C:/php/php8apache2_4.dll"
+
+          AddType application/x-httpd-php .php
+
+          <IfModule dir_module>
+              DirectoryIndex index.html index.php
+          </IfModule>
+
+          # Substitua o caminho abaixo pelo local onde está o public_html do framework
+          DocumentRoot "C:/caminho_até_o/public_html"
+
+          # Substitua o caminho abaixo pelo local onde está o public_html do framework   
+          <Directory "C:/caminho_até_o/public_html">
+              AllowOverride All
+              Require all granted
+          </Directory>
+      </VirtualHost>
+      ```
+      > **IMPORTANTE**: Substitua o caminho **`C:/caminho_até_o/public_html`** pelo local onde está localizado o public_html do framework.
+   * Salve o arquivo e feche <br><br>
+* Vá até **`C:\Apache24\bin`** e execute o arquivo **`httpd`**
+   * Dê permissão de acesso ao Firewall, caso o Windows peça, habilitando para redes domésticas, privadas e públicas.<br><br>
+* Abra seu navegador e acesse o endereço http://localhost:8000
+* Você deverá ver uma tela parecida com a seguite:<br><br>
+   <img src="https://user-images.githubusercontent.com/49572917/156065451-500b45da-f05b-4968-922d-fe462e38d5d0.png"><br><br>
+* **Pronto, você já está rodando o Galastri Framework!**
+</details>
 
 </details>
 </td></tr>
