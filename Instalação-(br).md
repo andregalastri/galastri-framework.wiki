@@ -5,17 +5,52 @@ O **Galastri Framework** é bem simples e direto na hora da instalação. Existe
 ## DOWNLOAD
 Escolha uma das formas de baixar o **Galastri Framework**:
 
-**Baixar pelo link:**<br>
+<table>
+<tr><td width="24" valign="top">
+<img src="https://user-images.githubusercontent.com/49572917/156080993-86920eaa-a7a3-4f52-b47a-a030cbfe35c0.png" width="24" height="24">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</td>
+<td width="9999"><span><b>CRIAR PROJETO PELO COMPOSER</b></span><br>
+<sup>Crie um projeto via linha de comando.</sup>
+<br>
+
+1. Abra o seu terminal ou linha de comando;
+1. Navegue até o diretório onde deseja criar um projeto;
+1. Execute o comando abaixo:<br>
+   ```bash
+   composer create-project andregalastri/galastri-framework:dev-main meu_projeto
+   ```
+   > **IMPORTANTE**: Substitua o **`meu_projeto`** por um nome que desejar.
+</td></tr>
+
+<tr><td width="24" valign="top">
+<img src="https://user-images.githubusercontent.com/49572917/156077234-7e07af90-510a-434a-a3a8-033045ed839b.png" width="24" height="24">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</td>
+<td width="9999"><span><b>BAIXAR PELO GIT</b></span><br>
+<sup>Baixe o repositório via linha de comando.</sup>
+<br>
+
+1. Abra o seu terminal ou linha de comando;
+1. Navegue até o diretório onde deseja que o framework seja baixado;
+1. Execute o comando abaixo:<br>
+   ```bash
+   git clone https://github.com/andregalastri/galastri-framework.git
+   ```
+</td></tr>
+
+<tr><td width="24" valign="top">
+<img src="https://user-images.githubusercontent.com/49572917/156076940-dd5e60fa-e2f7-454f-8458-35225d4d0f70.png" width="24" height="24">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</td>
+<td width="9999"><span><b>BAIXAR PELO DIRETAMENTE PELO LINK</b></span><br>
+<sup>Faça o download direto.</sup>
+<br>
+
 1. Baixe o arquivo através do link https://github.com/andregalastri/galastri-framework/archive/refs/heads/main.zip
 1. Extraia o arquivo baixado em um diretório de sua preferência.
-
-**Baixar pelo `git clone`:**
-1. Abra o seu software de terminal ou linha de comando;
-1. Navegue até o diretório onde deseja que o framework seja baixado;
-1. Digite e execute o comando abaixo:<br>
-**`git clone https://github.com/andregalastri/galastri-framework.git`**
-
-Qualquer uma das duas formas vão baixar exatamente o mesmo pacote de arquivos necessários para o funcionamento do framework.
+</td></tr>
+</table>
 
 <br>
 
@@ -33,7 +68,7 @@ Existem várias formas de executar tal arquivo. Veja abaixo alguns exemplos de c
 </td>
 <td width="9999"><span><b>UTILIZANDO O SERVIDOR EMBUTIDO DO PHP</b></span><br>
 <sup>Com certeza a forma mais fácil para conhecer o framework!</sup>
-<br><br>
+<br>
 
 Escolha abaixo seu sistema operacional
 <details>
@@ -55,13 +90,16 @@ Escolha abaixo seu sistema operacional
       extension=pdo_sqlite
       ```
     * Salve o arquivo e feche.<br><br>
-* Abra a Linha de Comando (CMD) e execute o seguinte comando. Lembre-se de preencher o caminho para o `public_html\index.php` onde você extraiu os arquivos do framework.
+* Abra a Linha de Comando (CMD) e execute o seguinte comando.<br>
    ```cmd
    cd C:\php
    php.exe -S localhost:8000 C:\CAMIMHO\ATÉ\O\public_html\index.php
    ```
+   > **IMPORTANTE**: substitua o **`C:\CAMIMHO\ATÉ\O\public_html\index.php`** para o caminho onde está o **`public_html/index.php`**, do framework que você acabou de baixar!
+<br>
+
 * Abra seu navegador e acesse o endereço http://localhost:8000
-* Você deverá ver uma tela parecida com a seguite:<br>
+* Você deverá ver uma tela parecida com a seguite:<br><br>
    <img src="https://user-images.githubusercontent.com/49572917/156065451-500b45da-f05b-4968-922d-fe462e38d5d0.png">
 
 </details>
@@ -78,8 +116,11 @@ Escolha abaixo seu sistema operacional
    ```bash
    php -S localhost:8000 C:\CAMIMHO\ATÉ\O\public_html\index.php
    ```
+   > **IMPORTANTE**: substitua o **`C:\CAMIMHO\ATÉ\O\public_html\index.php`** para o caminho onde está o **`public_html/index.php`**, do framework que você acabou de baixar!
+<br>
+
 * Abra seu navegador e acesse o endereço http://localhost:8000
-* Você deverá ver uma tela parecida com a seguite:<br>
+* Você deverá ver uma tela parecida com a seguite:<br><br>
    <img src="https://user-images.githubusercontent.com/49572917/156065451-500b45da-f05b-4968-922d-fe462e38d5d0.png">
 </details>
 
