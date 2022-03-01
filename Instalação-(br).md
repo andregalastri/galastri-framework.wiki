@@ -8,9 +8,9 @@ Escolha uma das formas de baixar o **Galastri Framework**:
 <table>
 <tr><td width="24" valign="top">
 <img src="https://user-images.githubusercontent.com/49572917/156080993-86920eaa-a7a3-4f52-b47a-a030cbfe35c0.png" width="24" height="24">
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </td>
-<td width="9999"><span><b>CRIAR PROJETO PELO COMPOSER</b></span><br>
+<td width="100%"><span><b>CRIAR PROJETO PELO COMPOSER</b></span><br>
 <sup>Crie um projeto via linha de comando</sup>
 <br>
 
@@ -25,9 +25,9 @@ Escolha uma das formas de baixar o **Galastri Framework**:
 
 <tr><td width="24" valign="top">
 <img src="https://user-images.githubusercontent.com/49572917/156077234-7e07af90-510a-434a-a3a8-033045ed839b.png" width="24" height="24">
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </td>
-<td width="9999"><span><b>CLONAR PELO GIT</b></span><br>
+<td width="100%"><span><b>CLONAR PELO GIT</b></span><br>
 <sup>Baixe o repositório via linha de comando</sup>
 <br>
 
@@ -41,9 +41,9 @@ Escolha uma das formas de baixar o **Galastri Framework**:
 
 <tr><td width="24" valign="top">
 <img src="https://user-images.githubusercontent.com/49572917/156076940-dd5e60fa-e2f7-454f-8458-35225d4d0f70.png" width="24" height="24">
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </td>
-<td width="9999"><span><b>BAIXAR DIRETAMENTE PELO LINK</b></span><br>
+<td width="100%"><span><b>BAIXAR DIRETAMENTE PELO LINK</b></span><br>
 <sup>Faça o download direto</sup>
 <br>
 
@@ -107,9 +107,9 @@ Agora, precisamos de um servidor HTTP que rode o PHP, para que o arquivo **`inde
 <table>
 <tr><td width="24" valign="top">
 <img src="https://user-images.githubusercontent.com/49572917/156057214-abbe4f9f-3243-4971-9d56-ce0f8e97250b.png" width="24" height="24">
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </td>
-<td width="9999"><span><b>USAR O SERVIDOR EMBUTIDO DO PHP</b></span><br>
+<td width="100%"><span><b>USAR O SERVIDOR EMBUTIDO DO PHP</b></span><br>
 <sup>A forma mais rápida e fácil para conhecer o framework</sup>
 <br>
 
@@ -154,9 +154,9 @@ Escolha abaixo seu sistema operacional
 
 <tr><td width="24" valign="top">
 <img src="https://user-images.githubusercontent.com/49572917/156190514-e95526b0-922f-408c-bf84-fee6b31aa8f2.png" width="24" height="24">
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </td>
-<td width="9999"><span><b>USAR O SERVIDOR APACHE COM PHP</b></span><br>
+<td width="100%"><span><b>USAR O SERVIDOR APACHE COM PHP</b></span><br>
 <sup>A forma mais comum em servidores</sup>
 <br>
 
