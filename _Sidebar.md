@@ -1,9 +1,7 @@
 <table>
     <tr><td align="center">:us: <b><code>ENG</code></b></td></tr>
     <tr>
-        <td align="center">Coming soon<br>
-           <img src="https://user-images.githubusercontent.com/49572917/156223399-83e58968-f489-4400-bf64-18c3c93f6818.png">
-        </td>
+        <td align="center">Coming soon</td>
     </tr>
 </table>
 
@@ -36,7 +34,6 @@
             </ul>
             <h4><a href="#">Debug</a></h4>
             <h4><a href="#">URL Tags</a></h4>
-            <img src="https://user-images.githubusercontent.com/49572917/156223399-83e58968-f489-4400-bf64-18c3c93f6818.png">
         </td>
     </tr>
 </table>
