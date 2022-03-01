@@ -50,6 +50,7 @@ Escolha uma das formas de baixar o **Galastri Framework**:
 1. Baixe o arquivo através do link https://github.com/andregalastri/galastri-framework/archive/refs/heads/main.zip
 1. Extraia o arquivo baixado em um diretório de sua preferência.
 </td></tr>
+<tr><td colspan="2"><img src="https://user-images.githubusercontent.com/49572917/156223399-83e58968-f489-4400-bf64-18c3c93f6818.png"></td></tr>
 </table>
 
 <br>
@@ -223,4 +224,5 @@ Escolha abaixo seu sistema operacional
 
 </details>
 </td></tr>
+<tr><td colspan="2"><img src="https://user-images.githubusercontent.com/49572917/156223399-83e58968-f489-4400-bf64-18c3c93f6818.png"></td></tr>
 </table>
