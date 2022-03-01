@@ -178,7 +178,7 @@ Escolha abaixo seu sistema operacional
       Include conf/extra/galastri-framework.conf
       ```
    * Salve o arquivo e feche.
-   * Vá até **`C:\Apache24\conf\extras`** e crie um novo arquivo chamado **`galastri-framework.conf`**<br><br>
+   * Vá até **`C:\Apache24\conf\extra`** e crie um novo arquivo chamado **`galastri-framework.conf`**<br><br>
       > **IMPORTANTE**: Tenha atenção à extensão. O arquivo deve ter a extensão `.conf`
    * Abra o **`galastri-framework.conf`** e cole os comandos a seguir:
       ```conf
