@@ -1,5 +1,5 @@
 # COMEÇANDO
-O **Galastri Framework** é bem simples e direto na hora da instalação. Existem diversas formas para executá-lo. Aqui, daremos alguns exêmplos básicos de como iniciar um ambiente para você começar a utilizá-lo!
+O **Galastri Framework** é bem simples e direto na hora da instalação. Veja abaixo alguns exêmplos básicos de como iniciar um ambiente começar!
 <br>
 
 ## DOWNLOAD
