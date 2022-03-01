@@ -55,9 +55,9 @@ Escolha uma das formas de baixar o **Galastri Framework**:
 <br>
 
 ## MÃOS À OBRA!
-Uma vez baixado e extraído os arquivos do framework, acesse o local onde eles estão. Você verá que existe uma pasta chamada **`public_html`**. Dentro dela, há um arquivo chamado **`index.php`**. Este é o arquivo que irá inicializar o framework, portanto, é necessário que executemos este arquivo em um servidor HTTP com [PHP](https://www.php.net/) (7.4 ou superior).
+Acesse o local onde os arquivos do framework foram baixados. Você verá que existe uma pasta chamada **`public_html`**. Dentro dela, há um arquivo chamado **`index.php`**. Este é o arquivo que irá inicializar o framework!
 
-Existem várias formas de executar tal arquivo. Veja abaixo alguns exemplos de como fazer:
+Para executar este arquivo vamos precisar de um servidor HTTP com [PHP](https://www.php.net/) (7.4 ou superior). Veja abaixo alguns exemplos de como fazer:
 
 <br>
 
@@ -66,8 +66,8 @@ Existem várias formas de executar tal arquivo. Veja abaixo alguns exemplos de c
 <img src="https://user-images.githubusercontent.com/49572917/156057214-abbe4f9f-3243-4971-9d56-ce0f8e97250b.png" width="24" height="24">
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </td>
-<td width="9999"><span><b>UTILIZANDO O SERVIDOR EMBUTIDO DO PHP</b></span><br>
-<sup>Com certeza a forma mais fácil para conhecer o framework!</sup>
+<td width="9999"><span><b>USAR O SERVIDOR EMBUTIDO DO PHP</b></span><br>
+<sup>Com certeza a forma mais rápida e fácil para conhecer o framework!</sup>
 <br>
 
 Escolha abaixo seu sistema operacional
@@ -114,9 +114,9 @@ Escolha abaixo seu sistema operacional
    ```
 * Assim que a instalação terminar execute o seguinte comando. Lembre-se de preencher o caminho para o `public_html\index.php` onde você extraiu os arquivos do framework.
    ```bash
-   php -S localhost:8000 C:\CAMIMHO\ATÉ\O\public_html\index.php
+   php -S localhost:8000 /CAMIMHO/ATÉ/O/public_html/index.php
    ```
-   > **IMPORTANTE**: substitua o **`C:\CAMIMHO\ATÉ\O\public_html\index.php`** para o caminho onde está o **`public_html/index.php`**, do framework que você acabou de baixar!
+   > **IMPORTANTE**: substitua o **`/CAMIMHO/ATÉ/O/public_html/index.php`** para o caminho onde está o **`public_html/index.php`**, do framework que você acabou de baixar!
 <br>
 
 * Abra seu navegador e acesse o endereço http://localhost:8000
